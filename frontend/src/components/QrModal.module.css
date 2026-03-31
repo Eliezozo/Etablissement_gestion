@@ -1,0 +1,70 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.qrWrapper {
+  padding: 1rem;
+  background: var(--white);
+  border: 2px solid var(--blue-100);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.info {
+  text-align: center;
+}
+.infoLabel {
+  font-size: 0.75rem;
+  color: var(--gray-500);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+.infoValue {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--blue-800);
+}
+
+.urlBox {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--gray-50);
+  border: 1px solid var(--gray-200);
+  border-radius: var(--radius);
+  padding: 8px 12px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.urlText {
+  font-size: 0.75rem;
+  font-family: monospace;
+  color: var(--blue-800);
+  flex: 1;
+  word-break: break-all;
+}
+
+.copyBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  flex-shrink: 0;
+  padding: 2px;
+  border-radius: var(--radius-sm);
+  transition: transform 0.1s;
+}
+.copyBtn:hover { transform: scale(1.15); }
+
+.hint {
+  font-size: 0.78rem;
+  color: var(--gray-500);
+  text-align: center;
+  max-width: 320px;
+  line-height: 1.5;
+}
